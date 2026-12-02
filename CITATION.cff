@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Geospatial Polygon Slicer"
+type: software
+authors:
+  - family-names: "Vieira"
+    given-names: "Kelson Wendrel Conceição VIEIRA"
+    affiliation: "Universidade Federal do Oeste do Pará (UFOPA)"
+version: "1.0.0"
+repository-code: "https://github.com/kelwSagashi/PolygonSlicer.git"
+abstract: >
+  A Python implementation of a geospatial subdivision
+  algorithm based on the Polygon Divider approach,
+  designed to support geometric partitioning and
+  forest inventory applications.
+keywords:
+  - Geospatial subdivision
+  - Polygon partitioning
+  - Forest inventory
+  - Computational geometry
+  - Python
