@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Empacotamento PyInstaller
+build/
+dist/
+*.spec
+*.log
+
+# IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dados geoespaciais locais e resultados
+# Exemplos pequenos podem ser versionados em data/examples/.
+data/raw/
+data/processed/
+outputs/
+benchmarks/results/
