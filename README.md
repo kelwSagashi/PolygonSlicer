@@ -7,9 +7,7 @@ de Subdivisão Geoespacial para Aplicações em Inventários Florestais**.
 
 ## Autoria e origem
 
-**Autor da implementação, adaptações e interface:** Kelwp. Para citações
-acadêmicas ou distribuição pública, substitua esta identificação pelo nome
-completo do autor.
+**Autor da implementação, adaptações e interface:** KelwSagashi - Kelson wendrel Conceição Vieira
 
 O algoritmo principal foi inspirado e adaptado a partir do **RFCL-PolygonDivider**
 de Jonathan Huck. A implementação deste repositório é independente do QGIS:
